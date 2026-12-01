@@ -1,0 +1,69 @@
+{
+  "buku": [
+    {
+      "id": "4658e55a",
+      "judul": "Laut bercerita",
+      "genre": "Non-Fiction",
+      "status": "Completed",
+      "ditambahkan": "2026-11-23",
+      "penulis": "Leila S Chudori",
+      "total_halaman": 400,
+      "halaman_terakhir": 400
+    },
+    {
+      "id": "a6f46812",
+      "judul": "Sunset Bersama Rosie",
+      "genre": "Fiction",
+      "status": "Completed",
+      "ditambahkan": "2026-11-23",
+      "penulis": "Tere Liye",
+      "total_halaman": 400,
+      "halaman_terakhir": 400
+    },
+    {
+      "id": "4d249ea0",
+      "judul": "Hujan",
+      "genre": "Fiction",
+      "status": "Currently Reading",
+      "ditambahkan": "2026-11-29",
+      "penulis": "Tere Liye",
+      "total_halaman": 300,
+      "halaman_terakhir": 219
+    }
+  ],
+  "film": [
+    {
+      "id": "c2f02593",
+      "judul": "Godzilla Minus Zero",
+      "genre": "Action",
+      "status": "Watched",
+      "ditambahkan": "2026-11-23",
+      "tahun": 2026,
+      "rating": 5,
+      "ulasan": "this movies so peak, who would have thought to include a romance subplot in a Godzilla film?",
+      "tanggal_ditonton": "2026-11-23"
+    },
+    {
+      "id": "d77589f9",
+      "judul": "Drawing Closer",
+      "genre": "Drama",
+      "status": "Watched",
+      "ditambahkan": "2026-11-23",
+      "tahun": 2023,
+      "rating": 5,
+      "ulasan": "ubi semua",
+      "tanggal_ditonton": "2026-12-01"
+    },
+    {
+      "id": "b36dbdd5",
+      "judul": "Queen Of Tears",
+      "genre": "Drama",
+      "status": "Watched",
+      "ditambahkan": "2026-11-23",
+      "tahun": 2024,
+      "rating": 5,
+      "ulasan": "setiap eps bikin nangis",
+      "tanggal_ditonton": "2026-11-23"
+    }
+  ]
+}
